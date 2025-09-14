@@ -1,0 +1,45 @@
+body{
+  margin: 0px;
+}
+header{
+  background: #F55A5A;
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  align-items: center;
+  color: white;
+  height: 55px;
+}
+header > img{
+  width: 24px;
+  margin: 7px;
+}
+header > h1{
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: Inter;
+}
+.journal-entry{
+  display: flex;
+}
+.main-image-container{
+  width: 125px;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+  padding: 30px;
+}
+.main-image{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+article > h2{
+  color: black;
+  font-size: medium;
+  text-align: center;
+}
+article > span{
+  padding-top: 30px;
+}
